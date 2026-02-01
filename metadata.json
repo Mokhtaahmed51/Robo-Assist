@@ -1,0 +1,7 @@
+{
+  "name": "Robo Assistant",
+  "description": "A friendly voice assistant named Robo, created by Engineer Mokhtar Ahmed, featuring interactive facial expressions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
